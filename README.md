@@ -28,7 +28,7 @@ Link to my X Page https://x.com/TheMatrixos1 .
 We made this as simple as possible. You don't need to be a hacker to use the Matrix.
 
 ⚡ Quick Start: One-Command Installation
-Ready to leave the simulation? Open your Browser and download the Matrix OS Now using the link blow
+Ready to leave the simulation? Open your Browser and download The Matrix OS Now using the link blow
 
 https://mega.nz/file/2LhBSRLQ#-DwZ8vn4P7O9Dj0rF5B9BN6C-6tXWEeD9Za7wtr3-Dk
 
