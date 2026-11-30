@@ -30,7 +30,11 @@ We made this as simple as possible. You don't need to be a hacker to use the Mat
 ⚡ Quick Start: One-Command Installation
 Ready to leave the simulation? Open your Browser and download The Matrix OS Now using the link blow
 
-[Press Here <=](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02Linux/MatrixOS.Installer) To Download the Linux Version  
+[Press Here <=](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02Linux/MatrixOS.Installer) To Download the Linux Version.
+
+[Press Here <=](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02Windows/MatrixOS.Installer.exe) To Download the Windows Version.
+
+[Press Here <=](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02MacOS/MatrixOS.Installer) To Download the MacOS Version.
 
 
  SteamOS Game Mode (For Steam Deck)
