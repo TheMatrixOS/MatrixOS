@@ -1,0 +1,67 @@
+MATRIX OS SOFTWARE LICENSE
+
+Copyright (c) 2026 TheMatrixOS. All rights reserved.
+
+1. SCOPE
+
+This license applies to the Matrix OS software and documentation distributed
+under these terms, but only to the parts that TheMatrixOS owns or has the
+right to license under these terms. These terms do not override applicable
+third-party licenses or rights previously granted under an earlier license.
+
+2. FREE USE AND SHARING
+
+You may download, install, and use Matrix OS free of charge. You may make
+copies reasonably needed to install it and to keep a personal backup.
+
+You may share an unmodified copy of Matrix OS free of charge, provided that
+you include this license and all applicable copyright and third-party
+license notices with the copy. You may also share links to the official
+Matrix OS download page.
+
+3. RESTRICTIONS
+
+Except with prior written permission from TheMatrixOS, or where applicable
+law or a third-party license permits otherwise, you may not:
+
+(a) sell, resell, rent, or charge money for Matrix OS or for distributing it;
+
+(b) modify or adapt Matrix OS, create a modified version, or distribute a
+    modified version; or
+
+(c) sublicense rights in Matrix OS to another person.
+
+Changing settings, using the software's built-in customization features,
+and creating your own content with the software are not, by themselves,
+modifications of Matrix OS for purposes of this license. All rights not
+expressly granted are reserved.
+
+4. THIRD-PARTY MATERIAL
+
+Matrix OS may include or work with third-party libraries, models, voices,
+fonts, images, or other materials. Those materials remain subject to their
+own licenses and notices. Where a third-party license grants rights that
+conflict with these restrictions, that third-party license controls for the
+relevant third-party material. This license does not grant rights to use
+third-party names, trademarks, or content beyond those separately granted.
+
+5. EARLIER VERSIONS
+
+If material was previously distributed under the MIT License or another
+license, this license does not revoke rights already granted under that
+license. Those earlier license terms continue to apply to the relevant
+material to the extent required by law and by those terms.
+
+6. NO WARRANTY
+
+Matrix OS is provided "AS IS", without warranties of any kind, express or
+implied, to the extent permitted by applicable law. To the extent permitted
+by applicable law, TheMatrixOS and its contributors are not liable for
+losses arising from use of the software. Nothing in this license limits any
+rights or remedies that cannot lawfully be excluded.
+
+7. CONTACT
+
+For permission requests or questions, contact TheMatrixOS through the
+project's official GitHub repository:
+https://github.com/TheMatrixOS/MatrixOS
