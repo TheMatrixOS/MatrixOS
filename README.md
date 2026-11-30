@@ -114,7 +114,7 @@ Download the version for your device:
 
 - 🐧 **[Download for Linux / Steam Deck](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02Linux/MatrixOS.Installer)**
 - 🪟 **[Download for Windows](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02Windows/MatrixOS.Installer.exe)**
-- 🍎 **[Download for macOS](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02MacOS/MatrixOS,dmg)**
+- 🍎 **[Download for macOS](https://github.com/TheMatrixOS/MatrixOS/releases/download/0.02MacOS/MatrixOS.dmg)**
 
 Open the downloaded installer or package and follow its instructions. AI models, voices, and some supporting components may require additional downloads.
 
