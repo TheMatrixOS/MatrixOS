@@ -44,7 +44,6 @@ Search for a topic and watch Matrix explore readable web pages in a newspaper-in
 - Browse previously read pages with **Previous**, **Next**, and **Live**.
 - Set a research limit of up to **10,000 attempted pages**.
 - View available article images and open original sources.
-- Block selected words and website names from searches and URLs.
 
 *Internet access is required. Results, images, and the number of pages available depend on the websites and search providers.*
 
@@ -64,7 +63,7 @@ Use Matrix OS tools to explore network information and keep an eye on your conne
 
 Use your camera with Matrix’s Sentry tools, capture frames, and manage saved images in your account vault. Camera and AI features depend on your device and selected settings.
 
-### 🟩 Control Center &
+### 🟩 Control Center 
 
 Make the interface your own with Matrix-inspired settings and themes.
 
@@ -83,8 +82,6 @@ You can manage your own account, change your credentials after signing in, or de
 ### 🔗 Share Matrix
 
 Create a Share link to access supported guest features from another device on your local network. Manage connected devices and revoke access when needed.
-
-*Online searches, model downloads, shared connections, and other network features use the internet or local network when you choose to use them. Files exported outside the account vault are not automatically protected by it.*
 
 ---
 
