@@ -25,12 +25,11 @@ Speak with Matrix, select languages and voices, and turn written text into speec
 
 ### 🤖 Your AI Helper Robot
 
-Meet your floating robot companion! He can walk, climb, fly using magnetic thrust, and react when you move or throw him. Keep an eye on his fuel and battery, and watch him head for the charger when his power gets low.
+Meet your floating robot companion! He can walk, climb, fly using magnetic thrust, and react when you move or throw him.
 
 ### 💻 Cyber-Deck Architect & Autonomy
 
-Tell Matrix what you want to create and get help generating scripts and applications. Review generated code before running it.
-
+Tell Matrix what you want to create and get help generating scripts and applications.
 ---
 
 ## 🌐 EXPLORE // LOOK BEYOND THE GRID
@@ -61,19 +60,13 @@ Use Matrix OS tools to explore network information and keep an eye on your conne
 
 ## 🎭 CREATE // CUSTOMIZE YOUR REALITY
 
-### 🕶️ Matrix Face ID — Experimental
-
-Open your camera and experiment with face and body tracking, character overlays, voice effects, and avatar previews. Camera zoom and optional Sentry AI features are available in supported versions.
-
-*This feature is experimental and is not a replacement for secure biometric sign-in.*
-
 ### 📷 Sentry Core
 
 Use your camera with Matrix’s Sentry tools, capture frames, and manage saved images in your account vault. Camera and AI features depend on your device and selected settings.
 
-### 🟩 Control Center & Matrix Clock
+### 🟩 Control Center &
 
-Make the interface your own with Matrix-inspired settings and themes. Choose the **Matrix Clock** background and use your device’s time, a selected time zone, or a manually set time.
+Make the interface your own with Matrix-inspired settings and themes.
 
 ### 🎨 Coming Soon: The Creator’s Foundry
 
@@ -102,7 +95,7 @@ Create a Share link to access supported guest features from another device on yo
 - **Process Monitor & System Journal:** Inspect running processes and system activity.
 - **Audio Controller:** Manage supported audio devices and controls.
 - **Update Checker:** Check components and manage supported updates and dependencies.
-- **Matrix OS Compiler:** Build and package Matrix OS for supported platforms.
+
 
 *Hardware detection, GPU acceleration, voices, models, and individual features vary by operating system, hardware, installed dependencies, and Matrix OS version.*
 
